@@ -90,6 +90,16 @@
                 android:backgroundTint="#E74C3C"
                 android:textColor="@android:color/white" />
         </LinearLayout>
+        <Button
+            android:id="@+id/btnHistory"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="History"
+            android:layout_marginTop="20dp"
+            android:paddingStart="30dp"
+            android:paddingEnd="30dp"
+            android:backgroundTint="#008080"
+            android:textColor="@android:color/white"/>
     </LinearLayout>
 
 </LinearLayout>
